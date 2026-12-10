@@ -9,9 +9,13 @@ cron — no always-on machine required.
 
 | Email | Entry point | Schedule | Focus |
 |---|---|---|---|
-| The Engineer | `src/main.py` | Monday 06:00 UTC | Agentic coding, Claude Code, dev best practices |
-| The Builder | `src/main_builder.py` | Wednesday 06:00 UTC | AI business, solopreneurship, Italy angle |
+| The Engineer | `src/main.py` | Paused (manual only) | Agentic coding, Claude Code, dev best practices |
+| The Builder | `src/main_builder.py` | Paused (manual only) | AI business, solopreneurship, Italy angle |
 | YT Digest | `src/main_yt.py` | Daily fetch + Sunday email | YouTube playlist analysis |
+
+The Engineer and The Builder have their cron disabled: only YT Digest runs automatically.
+To resume one, restore the `schedule:` block in its workflow, or trigger it manually
+from Actions -> Run workflow.
 
 Every external step degrades gracefully: a dead feed is skipped, a failed LLM call
 falls back to a plain article list, so a run never crashes.
@@ -202,8 +206,8 @@ templates/
 cache/
   yt_cache.json           # Persisted YT analysis results (committed to repo)
 .github/workflows/
-  digest.yml              # Engineer cron (Mon 06:00 UTC)
-  builder-digest.yml      # Builder cron (Wed 06:00 UTC)
+  digest.yml              # Engineer, schedule paused (manual run only)
+  builder-digest.yml      # Builder, schedule paused (manual run only)
   yt-daily.yml            # YT fetch cron (daily 07:00 UTC)
   yt-weekly.yml           # YT email cron (Sun 08:00 UTC) + cache commit
 ```

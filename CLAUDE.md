@@ -4,11 +4,13 @@ Guidance for working in this repository.
 
 ## Purpose
 
-Zero-cost, server-less system that emails two weekly AI digests via GitHub Actions
-cron. No always-on machine required.
+Zero-cost, server-less system that emails AI digests via GitHub Actions cron.
+Only YT Digest runs on a schedule; the two RSS digests are paused. No always-on machine required.
 
-- The Engineer (`main.py`): Monday 06:00 UTC. Agentic coding, Claude Code, dev best practices.
-- The Builder (`main_builder.py`): Wednesday 06:00 UTC. AI business, solopreneurship, Italy angle.
+- The Engineer (`main.py`): schedule PAUSED (manual `workflow_dispatch` only).
+  Was Monday 06:00 UTC. Agentic coding, Claude Code, dev best practices.
+- The Builder (`main_builder.py`): schedule PAUSED (manual `workflow_dispatch` only).
+  Was Wednesday 06:00 UTC. AI business, solopreneurship, Italy angle.
 
 ## Architecture
 
