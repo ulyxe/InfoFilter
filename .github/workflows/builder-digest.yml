@@ -8,10 +8,7 @@
 name: Weekly Builder Digest
 
 on:
-  schedule:
-    - cron: '0 7 * * 1'   # Every Wednesday at 06:00 UTC. Format: minute hour day month weekday
-                           # Weekday: 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
-                           # To change day/time, edit the minute, hour, and/or weekday number.
+  # schedule disabled: only YT Digest stays active. Restore the cron to re-enable.
   workflow_dispatch:       # Also allows manual trigger from GitHub UI (Actions tab → Run workflow)
 
 jobs:
