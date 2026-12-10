@@ -2553,5 +2553,15 @@
     "topic": "Builder",
     "title": "MONTY DA TE - Studiare come in un videogioco",
     "processed_at": "2026-12-09T22:25:12"
+  },
+  "u003dtkNd38": {
+    "video_id": "u003dtkNd38",
+    "url": "https://www.youtube.com/watch?v=u003dtkNd38",
+    "status": "ok",
+    "analysis": "**Titolo:** I 5 livelli dell'AI\n**Canale:** Giovanni Beggiato\n**Durata stimata:** 1:17\n**Argomento principale:** Una panoramica concettuale sui 5 livelli di adozione dell'intelligenza artificiale, dal semplice uso della chat manuale fino a sistemi multi-agente autonomi e modelli senza filtri.\n**Punti chiave:**\n- **Livello 1 (Claude Chat / ChatGPT):** Uso base dell'AI tramite interfaccia chat, sicuro ma limitato da azioni manuali di copia-incolla.\n- **Livello 2 (Claude Code / Codex):** L'AI lavora direttamente sul computer locale dell'utente per gestire file e comandi, ma richiede sempre un input iniziale.\n- **Livello 3 (Cloud Agents):** Agenti che eseguono compiti in cloud 24/7 in modo autonomo, attivati da orari (schedule trigger) o eventi (event trigger).\n- **Livello 4 (Sistema Multi-Agente):** Più agenti specializzati che collaborano su una memoria aziendale condivisa per automatizzare processi complessi.\n- **Livello 5 (Modelli senza filtri):** Modelli privi di restrizioni usati per testare la sicurezza di software aziendali (pentesting, vulnerabilità).\n**Strumenti e tecnologie:** Claude Chat, ChatGPT, Claude Code, OpenAI Codex, Telegram\n**Risorse consigliate:** Community Skool \"Avanguardia Plus AI Automation\"\n**Metodologia:**\n- N/A\n**Builder ROI:** 4/5, Offre un framework strategico chiaro per comprendere come evolvere le automazioni aziendali e strutturare servizi AI monetizzabili.\n**Engineer ROI:** 3/5, Fornisce una panoramica architetturale utile per comprendere la transizione da local CLI agent a sistemi multi-agente in cloud.\n**Topic dominante:** Builder\n**Vale il tempo?** ⭐⭐⭐⭐\n**Perché:** Beneficia principalmente chi vuole comprendere la maturità d'uso dell'AI e come passare da prompt manuali ad architetture ad agenti autonomi per il business.\n**Tag:** #AI #CloudAgents #MultiAgent #ClaudeCode #Automation",
+    "rating": 4,
+    "topic": "Builder",
+    "title": "I 5 livelli dell'AI",
+    "processed_at": "2026-12-10T23:55:05"
   }
 }
