@@ -2563,5 +2563,15 @@
     "topic": "Builder",
     "title": "I 5 livelli dell'AI",
     "processed_at": "2026-12-10T23:55:05"
+  },
+  "g-ueD6qd_y0": {
+    "video_id": "g-ueD6qd_y0",
+    "url": "https://www.youtube.com/watch?v=g-ueD6qd_y0",
+    "status": "ok",
+    "analysis": "**Titolo:** Dove usare Claude (e perché io uso VS Code)\n**Canale:** Raffaelito\n**Durata stimata:** 02:00\n**Argomento principale:** Confronto tra i diversi ambienti di utilizzo di Claude (Chat, App Desktop, VS Code e Terminale) e motivazioni per scegliere VS Code come ambiente di lavoro principale.\n**Punti chiave:**\n- L'utilizzo di Claude spazia dalla modalità Chat (più semplice, meno controllo) al Terminale (massimo controllo e potenza, ma più complesso).\n- La modalità Chat tradizionale (web/desktop) ha un'infrastruttura (\"harness\") limitata e mette l'AI al centro al posto del progetto.\n- VS Code con il plugin Claude Code rappresenta il miglior compromesso, mettendo al centro del flusso di lavoro i file dell'utente.\n- VS Code offre espandibilità illimitata tramite estensioni gratuite (visualizzatori di file, integrazione Git, personalizzazioni grafiche).\n- Con VS Code è possibile gestire comandi avanzati (come hooks e permessi) non supportati dall'app desktop standard.\n- L'ambiente di lavoro (workspace) rimane unico: è possibile cambiare interfaccia (App, VS Code, Terminale) senza perdere i progressi sui file.\n**Strumenti e tecnologie:** Claude, Claude Code, VS Code, Terminale, Git, Excalidraw\n**Risorse consigliate:** Corso su Claude Code per non programmatori (link in descrizione)\n**Metodologia:**\nN/A\n**Builder ROI:** 4/5 — Spiega in modo chiaro come strutturare un workspace orientato ai propri file per automatizzare processi e aumentare la produttività senza essere sviluppatori.\n**Engineer ROI:** 4/5 — Fornisce un'ottima panoramica sui vantaggi dell'integrazione di Claude Code dentro VS Code rispetto alla CLI pura o all'interfaccia desktop.\n**Topic dominante:** Entrambi\n**Vale il tempo?** ⭐⭐⭐⭐\n**Perché:** Chiarisce perfettamente la differenza concettuale tra l'uso passivo di una chat AI e la creazione di un ambiente di lavoro agentico personalizzato attorno ai propri file.\n**Tag:** #ClaudeCode #VSCode #Produttività #AI #Automation",
+    "rating": 4,
+    "topic": "Entrambi",
+    "title": "Dove usare Claude (e perché io uso VS Code)",
+    "processed_at": "2026-12-12T00:18:33"
   }
 }
